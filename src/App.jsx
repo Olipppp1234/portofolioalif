@@ -111,7 +111,7 @@ export default function App() {
       {phase !== "done" && <Intro leaving={phase === "leaving"} onReady={() => setReady(true)} onProgress={setProgress} />}
 
       <main className={phase === "intro" ? "hidden" : "shown"}>
-        <section className="hero">
+      <section className="hero">
           <div className="hero-text">
             <p className="mono hero-hello">{profile.hero.greeting}</p>
             <AnimatedName text={profile.name} />
